@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.vsidx
+
+# Build
+build/
+out/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Binarios
+*.exe
+*.dll
+*.obj
+*.lib
